@@ -1,10 +1,58 @@
-/*
- * This is a manifest file that'll be compiled into application.css.
- *
- * With Propshaft, assets are served efficiently without preprocessing steps. You can still include
- * application-wide styles in this file, but keep in mind that CSS precedence will follow the standard
- * cascading order, meaning styles declared later in the document or manifest will override earlier ones,
- * depending on specificity.
- *
- * Consider organizing styles into separate files for maintainability.
- */
+/* ===== GLOBAL ===== */
+body {
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: #212529;
+}
+
+/* Centrer le contenu */
+.container {
+  max-width: 700px;
+}
+
+/* ===== TITRES ===== */
+h1 {
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color: #343a40;
+}
+
+/* ===== FORM ===== */
+form {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+input[type="text"] {
+  border-radius: 8px;
+  border: 1px solid #ced4da;
+  padding: 10px;
+  transition: 0.2s;
+}
+
+input[type="text"]:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.2rem rgba(13,110,253,.25);
+  outline: none;
+}
+
+/* ===== BUTTON ===== */
+button, input[type="submit"] {
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-weight: 600;
+}
+
+/* ===== LINKS ===== */
+a {
+  text-decoration: none;
+}
+
+/* ===== ANSWER BOXES ===== */
+.alert {
+  border-radius: 12px;
+  padding: 15px;
+  font-size: 16px;
+}
